@@ -1,0 +1,23 @@
+Finance Pro: ফোনে ইনস্টল করার নিয়ম
+
+ক) অনলাইনে রাখা (একবারই করতে হবে, কম্পিউটারে সহজ)
+1. ZIP ফাইলটি Extract করুন।
+2. github.com-এ ফ্রি অ্যাকাউন্ট খুলুন।
+3. New repository চাপুন। নাম দিন finance-pro, Public বেছে নিয়ে Create করুন।
+4. "uploading an existing file" লিংকে চাপুন। ফোল্ডারের ভেতরের সব ফাইল টেনে দিন (ফোল্ডারটি নয়)। তারপর Commit changes।
+5. Settings > Pages-এ যান। Source: "Deploy from a branch", Branch: main, ফোল্ডার: / (root), তারপর Save।
+6. কয়েক মিনিট পরে ওই পেজে লিংক দেখাবে, যেমন https://আপনার-নাম.github.io/finance-pro/
+
+খ) Android
+Chrome-এ লিংক খুলুন > ⋮ মেনু > "Install app" বা "Add to Home screen"।
+
+গ) iPhone
+Safari-তে লিংক খুলুন > Share বাটন > "Add to Home Screen" > Add।
+
+জরুরি কথা
+- আগে ইনস্টল করুন, তারপর হোম স্ক্রিনের আইকন থেকে খুলে হিসাব লিখুন।
+- ডাটা শুধু ওই ফোনে থাকে। Android আর iPhone-এর ডাটা নিজে থেকে মিলবে না।
+- এক ফোন থেকে অন্য ফোনে নিতে: Settings > Backup নিন, ফাইলটি অন্য ফোনে পাঠান, সেখানে "Backup ফিরিয়ে আনুন"। এতে অন্য ফোনের আগের ডাটা বদলে যায় (যোগ হয় না)।
+- সপ্তাহে অন্তত একবার Backup নিন।
+- Backup ও CSV ফাইলে আপনার হিসাব খোলা অবস্থায় থাকে। এগুলো GitHub-এ আপলোড করবেন না।
+- অ্যাপে PIN বা পাসওয়ার্ড লক নেই।

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Finance Pro</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#0b3b25">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Finance Pro">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f5f4ef;--card:#fff;--text:#13221a;--mute:#6f7b73;--acc:#0b6b3a;--on:#fff;--hero:linear-gradient(145deg,#12472e,#08251a);--line:#13221a17;--soft:#e9efe9;--in:#128745;--out:#c83b31}
+body.dark{--bg:#07110d;--card:#101d17;--text:#f2f5ef;--mute:#92a89c;--acc:#d8b46a;--on:#10170f;--hero:linear-gradient(140deg,#1a412e,#0b1f16 55%,#342f16);--line:#d8b46a30;--soft:#1c2d24;--in:#4ed98b;--out:#ff8a7a}
+html,body{height:100%}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif;background:var(--bg);color:var(--text)}
+#app{max-width:480px;margin:auto;height:100vh;height:100dvh;display:flex;flex-direction:column}
+button,input,select{font:inherit;color:inherit;border:0;background:none}button{cursor:pointer}
+main{flex:1;overflow-y:auto;padding:calc(18px + env(safe-area-inset-top)) 15px 20px}
+header{display:flex;align-items:center;gap:10px;margin-bottom:16px;font-weight:700;font-size:19px}header>span{flex:1}
+small{display:block;font-size:11.5px;color:var(--mute);font-weight:500}
+.round{width:42px;height:42px;border-radius:50%;background:var(--card);border:1px solid var(--line);flex:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:15px;margin-bottom:12px}
+h3{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;margin-bottom:10px}
+.link{color:var(--acc);font-size:12.5px;font-weight:700;padding:4px}
+.hero{background:var(--hero);color:#fff;border-radius:24px;padding:20px;margin-bottom:12px}.hero small{color:#ffffffb8}
+.hero strong{display:block;font-size:32px;margin:2px 0;overflow-wrap:anywhere}.hero .eye{float:right;background:#ffffff22;border-radius:12px;padding:7px 12px;font-size:12px}
+.io{display:flex;gap:8px;margin-top:12px}.io div{flex:1;min-width:0;background:#ffffff18;border-radius:14px;padding:9px 12px;font-size:12px}.io b{display:block;font-size:15px;overflow-wrap:anywhere}
+.act{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:12px}.act button{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 2px;font-size:11.5px;font-weight:600}.act i{display:block;font-style:normal;font-size:20px}
+.t{height:10px;border-radius:9px;background:var(--soft);overflow:hidden}.t i{display:block;height:100%;background:var(--acc);border-radius:9px}
+.two{display:flex;justify-content:space-between;gap:8px;margin-top:8px;font-size:12.5px;font-weight:600}
+.tx{display:flex;align-items:center;gap:10px;width:100%;padding:9px 0;font-size:13.5px;font-weight:600;text-align:left;border-bottom:1px solid var(--line)}.tx:last-child{border:0}
+.tx>span{flex:1;min-width:0;overflow-wrap:anywhere}.in{color:var(--in)}.out{color:var(--out)}
+.chips{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}.chip{padding:8px 16px;border-radius:20px;border:1px solid var(--line);background:var(--card);font-size:12.5px;font-weight:700}
+.chip.on,.main{background:var(--acc);color:var(--on)}
+.main{width:100%;padding:13px;border-radius:16px;font-weight:700;margin-bottom:8px}
+.danger{color:var(--out);width:100%;padding:10px;font-weight:700}
+label{display:block;font-size:12.5px;font-weight:700;margin-bottom:10px}
+.f{display:block;width:100%;margin-top:4px;padding:12px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-size:16px;font-weight:500;min-width:0;min-height:48px}
+select option{background:var(--card);color:var(--text)}
+.month{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-weight:700}
+.line{display:flex;justify-content:space-between;gap:8px;width:100%;padding:13px 0;border-bottom:1px solid var(--line);font-size:13.5px;font-weight:600;text-align:left}.line:last-child{border:0}
+nav{display:flex;justify-content:space-around;align-items:center;background:var(--card);border-top:1px solid var(--line);padding:8px 6px calc(10px + env(safe-area-inset-bottom))}
+nav button{font-size:11px;font-weight:600;color:var(--mute);min-width:58px}nav span{display:block;font-size:20px}nav button.on{color:var(--acc)}
+nav .plus{width:52px;height:52px;min-width:52px;border-radius:50%;background:var(--acc);color:var(--on);font-size:28px}
+svg{display:block;width:100%}text{font-size:10px;fill:var(--mute)}
+.empty{text-align:center;padding:16px;color:var(--mute);font-size:13px}
+#toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:var(--text);color:var(--bg);padding:10px 16px;border-radius:18px;font-size:13px;opacity:0;pointer-events:none;transition:.3s;width:max-content;max-width:90%;text-align:center}
+</style>
+</head>
+<body>
+<div id="app"><main id="m"></main><nav id="n"></nav></div><div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
